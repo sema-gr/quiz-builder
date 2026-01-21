@@ -1,0 +1,165 @@
+:global(label),
+:global(p) {
+    color: #1e293b;
+    font-weight: 600;
+    user-select: none;
+}
+
+.main {
+    max-width: 800px;
+    margin: auto;
+    padding: 24px;
+}
+
+.heading {
+    font-size: 2rem;
+    margin-bottom: 24px;
+    color: #0e223f;
+    font-weight: 700;
+    text-align: center;
+}
+
+.title {
+    font-size: 2.25rem;
+    font-weight: 700;
+    margin-bottom: 32px;
+    color: #0e223f;
+}
+
+.text {
+    font-size: 1rem;
+    margin-bottom: 16px;
+    color: #000000;
+    font-weight: 600;
+}
+
+.formGroup {
+    margin-bottom: 16px;
+}
+
+.inputFull,
+.questionTextInput > input,
+.optionInput,
+.select {
+    width: 100%;
+    padding: 8px 12px;
+    margin-top: 6px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: inherit;
+    outline-offset: 2px;
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+    box-sizing: border-box;
+}
+
+.inputFull:focus,
+.questionTextInput > input:focus,
+.optionInput:focus,
+.select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.3);
+}
+
+.labelCorrectAnswer {
+    display: flex;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.labelCorrectAnswerText {
+    color: #1e293b;
+    font-weight: 600;
+    user-select: none;
+}
+
+.questionBlock {
+    margin-bottom: 24px;
+    padding: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+.selectMargin {
+    margin-left: 8px;
+    width: auto;
+}
+
+.btnDelete {
+    width: 150px;
+    height: 30px;
+    margin-top: 12px;
+    background-color: #670000;
+    color: white;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btnAddQuestion {
+    margin-top: 12px;
+    padding: 10px 16px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btnSubmit {
+    margin-top: 24px;
+    padding: 12px 20px;
+    background-color: #10b981;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.optionRow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.optionInput {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 1;
+}
+
+.btnRemoveOption {
+    margin-left: 8px;
+    background-color: #670000;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 8px;
+    cursor: pointer;
+}
+
+.btnAddOption {
+    margin-top: 8px;
+    padding: 6px 12px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.correctAnswerCheckboxLabel {
+    margin-right: 12px;
+    user-select: none;
+}
